@@ -44,6 +44,12 @@ forum = "https://github.com/yosupo06/library-checker-problems/issues/37"
 [[tests]]
     name = "augmented_cycle.cpp"
     number = 3
+[[tests]]
+    name = "push_relabel_killer.cpp"
+    number = 1
+[[tests]]
+    name = "push_relabel_killer_mirror.cpp"
+    number = 1
 
 [params]
     L_MAX = 100_000

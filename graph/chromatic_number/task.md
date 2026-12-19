@@ -1,7 +1,7 @@
 ## @{keyword.statement}
 
 @{lang.en}
-Given a simple undirected graph with $N$ vertices and $M$ edges. $i$-th edge is $\lbrace u_i, v_i\rbrace$。
+Given a simple undirected graph with $N$ vertices and $M$ edges. $i$-th edge is $\lbrace u_i, v_i\rbrace$.
 
 Calculate the chromatic number $C$.
 

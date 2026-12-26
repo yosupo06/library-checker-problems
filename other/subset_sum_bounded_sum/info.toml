@@ -1,0 +1,26 @@
+title = "Subset Sum (Bounded Sum)"
+timelimit = 3.0
+forum = "https://github.com/yosupo06/library-checker-problems/pull/1450"
+
+[[tests]]
+    name = "example.in"
+    number = 2
+[[tests]]
+    name = "small.cpp"
+    number = 6
+[[tests]]
+    name = "large.cpp"
+    number = 7
+[[tests]]
+    name = "word_boundary.cpp"
+    number = 6
+[[tests]]
+    name = "zero_mod.cpp"
+    number = 2
+[[tests]]
+    name = "structured.cpp"
+    number = 4
+
+[params]
+    N_MAX = 500000
+    T_MAX = 10000000

@@ -30,7 +30,7 @@ $i$ から $j$ への辺が存在するのは、$S_i$ の $\lfloor j/4 \rfloor$ 
 
 - $1 \leq N \leq @{param.N_MAX}$
 - $|S_i| = \lceil N/4 \rceil$
-- $S_i \in \{\mathtt{0},\ldots,\mathtt{9},\mathtt{A},\ldots,\mathtt{F}\}^{\lceil N/4 \rceil}$
+- $S_i \in \lbrace\mathtt{0},\ldots,\mathtt{9},\mathtt{A},\ldots,\mathtt{F}\rbrace^{\lceil N/4 \rceil}$
 
 @{lang.en}
 

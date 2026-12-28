@@ -61,7 +61,6 @@ problems = [
   "cycle_detection_undirected",
   "shortest_path",
   "scc",
-  "dense_scc",
   "incremental_scc",
   "k_shortest_walk",
   "two_edge_connected_components",

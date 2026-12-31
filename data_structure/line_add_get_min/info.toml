@@ -26,6 +26,9 @@ forum = "https://github.com/yosupo06/library-checker-problems/issues/174"
 [[tests]]
     name = "no_output.cpp"
     number = 1
+[[tests]]
+    name = "boundary_rounding.in"
+    number = 2
 
 [[solutions]]
     name = "naive.cpp"

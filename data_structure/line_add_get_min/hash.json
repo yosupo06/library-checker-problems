@@ -1,4 +1,8 @@
 {
+  "boundary_rounding_00.in": "6464f32157b558de227def864e17350b9919962b3e1a2f0503affb809b68b9c4",
+  "boundary_rounding_00.out": "6c284d06ec6b497602fecf8a4d1c36027d12cb4cdbd9014e53046e15d86d4896",
+  "boundary_rounding_01.in": "f89afbd418202900817fba78f60311b0f71fb5e639766a94277ce118b5dd2745",
+  "boundary_rounding_01.out": "6c284d06ec6b497602fecf8a4d1c36027d12cb4cdbd9014e53046e15d86d4896",
   "example_00.in": "24eea89347c3b08dcaa8d74a65e7f2feea810ff2d546a4edd7e0b6d16cfff2ff",
   "example_00.out": "0279d3f67e3dae5e63b1a2bd967def7af53f182096efc70bd55f11c4acd42caa",
   "half_00.in": "30e5445a622a5752ab391df23c240d2ab39a0caa1434deb307098f633babfa43",

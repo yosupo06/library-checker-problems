@@ -41,6 +41,9 @@ forum = "https://github.com/yosupo06/library-checker-problems/issues/42"
 [[tests]]
     name = "all_same.cpp"
     number = 4
+[[tests]]
+    name = "same_value_fft_killer.cpp"
+    number = 4
 
 [[solutions]]
     name = "naive.cpp"
